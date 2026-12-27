@@ -164,15 +164,21 @@ On Apple Silicon, MLX 1.7B delivered audio to an in-memory receiver before synth
 
 ## Community contributions
 
-Thank you to the people whose reports and proposals informed our own implementations. We wrote the changes independently without merging these three pull requests.
+From tracking down silent playback in Safari to finding ways to hear agent replies on Windows, these contributors saved us a lot of trial and error. Thank you!
 
 - [@tiramisu-sama](https://github.com/tiramisu-sama) · [#1](https://github.com/Hajimi0721owo/HachiMic/pull/1) reported silent Safari playback and proposed a compatibility fix.
 - [@Laolai66](https://github.com/Laolai66) · [#4](https://github.com/Hajimi0721owo/HachiMic/pull/4) proposed Windows 10 support and reported CPU 0.6B results on 22H2 x64.
 - [@vvv017](https://github.com/vvv017) · [#5](https://github.com/Hajimi0721owo/HachiMic/pull/5) proposed Windows read-aloud workflows for Codex, Dot and Antigravity.
 
-Sharing a dubbing tip, adding test results or correcting a credit? One docs PR is enough.
+**Want to help improve HachiMic?**
 
-For code changes, follow our [two-PR guide](CONTRIBUTING.md#contributing-to-hachimic). We use the code PR as a reference and handle implementation and testing ourselves. We review and merge your [contributor entry](CONTRIBUTORS.md) separately, keeping you as the commit author.
+Many people use AI to help write code, and so do we. AI can make a lot of changes quickly. When a PR gets large, it’s harder for us to review every line and easier to miss a potential security issue.
+
+HachiMic runs on your computer and handles your recordings and scripts. To help protect your device and your data, we don’t merge code PRs directly. When we adopt your idea, we write and test the code ourselves, keeping the changes small enough to check each one carefully.
+
+We also want people to know who helped. Our [two-PR guide](CONTRIBUTING.md#contributing-to-hachimic) shows how to send your code and [contributor entry](CONTRIBUTORS.md) separately. We’ll review and merge the entry with your name on the commit. When we use your idea, we’ll also thank you in the [changelog](CHANGELOG.md) and link to your original PR.
+
+Sharing a dubbing tip, adding test results or correcting a credit? One docs PR is enough.
 
 ## Community tips · Hear task results on Windows
 

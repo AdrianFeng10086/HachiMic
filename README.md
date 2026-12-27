@@ -159,15 +159,21 @@ Safari 会等整段合成后再播放。若浏览器拦截自动播放，点消�
 
 ## 社区贡献
 
-感谢以下朋友分享问题、方案和实测经验。我们据此在 HachiMic 中独立实现了相关功能，未合并这三份 PR。
+从 Safari 里听不到声音，到怎么在 Windows 上听 Agent 读回复，下面几位朋友分享的思路和实测经验让我们少走了不少弯路。谢谢你们！
 
 - [@tiramisu-sama](https://github.com/tiramisu-sama) · [#1](https://github.com/Hajimi0721owo/HachiMic/pull/1) 反馈 Safari 对话无声，提出兼容播放方案。
 - [@Laolai66](https://github.com/Laolai66) · [#4](https://github.com/Hajimi0721owo/HachiMic/pull/4) 建议支持 Windows 10，分享 22H2 x64 上 CPU 0.6B 的实测结果。
 - [@vvv017](https://github.com/vvv017) · [#5](https://github.com/Hajimi0721owo/HachiMic/pull/5) 为 Windows 上的 Codex、Dot 和 Antigravity 提出自动朗读方案。
 
-想分享配音小技巧、补充实测结果或更正署名？提一个文档 PR 就好。
+**如果你也想一起改进哈基麦**
 
-如果已经写好了代码，欢迎按[双 PR 指南](CONTRIBUTING.md)分享。代码 PR 供我们参考，采纳后由我们独立实现和测试。另一份 PR 只写[贡献记录](CONTRIBUTORS.md)，我们核对后会合并，保留你的署名。
+现在很多朋友都用 AI 帮忙写代码，我们自己也是。AI 写得快，但要逐行看懂这些改动却需要不少时间。一次改动多了，审查时也容易漏掉潜在的安全问题。
+
+哈基麦在你的电脑上运行，还会接触到你的录音和文稿。为了保护大家的设备和数据安全，我们不直接合并代码 PR。采纳你的思路后，我们会自己动手实现和测试，尽量缩小改动范围，方便逐项检查。
+
+我们也想让大家知道是谁帮了忙。欢迎按[双 PR 指南](CONTRIBUTING.md)把代码和[贡献记录](CONTRIBUTORS.md)分开提交。我们会核对并合并贡献记录，保留你的署名。采纳你的方案后，我们还会在[更新记录](CHANGELOG.md)里感谢你，附上原 PR 的链接。
+
+想分享配音小技巧、补充实测结果或更正署名？提一个文档 PR 就好。
 
 ## 社区实践 · 在 Windows 上听任务结果
 
