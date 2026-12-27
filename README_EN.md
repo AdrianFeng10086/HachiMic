@@ -170,7 +170,9 @@ Thank you to the people whose reports and proposals informed our own implementat
 - [@Laolai66](https://github.com/Laolai66) · [#4](https://github.com/Hajimi0721owo/HachiMic/pull/4) proposed Windows 10 support and reported CPU 0.6B results on 22H2 x64.
 - [@vvv017](https://github.com/vvv017) · [#5](https://github.com/Hajimi0721owo/HachiMic/pull/5) proposed Windows read-aloud workflows for Codex, Dot and Antigravity.
 
-You’re welcome to clarify your credit or test setup in a README-only PR. This is optional and separate from GitHub’s Contributors list.
+Sharing a dubbing tip, adding test results or correcting a credit? One docs PR is enough.
+
+For code changes, follow our [two-PR guide](CONTRIBUTING.md#contributing-to-hachimic). We use the code PR as a reference and handle implementation and testing ourselves. We review and merge your [contributor entry](CONTRIBUTORS.md) separately, keeping you as the commit author.
 
 ## Community tips · Hear task results on Windows
 

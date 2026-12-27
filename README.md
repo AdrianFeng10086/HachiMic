@@ -165,7 +165,9 @@ Safari 会等整段合成后再播放。若浏览器拦截自动播放，点消�
 - [@Laolai66](https://github.com/Laolai66) · [#4](https://github.com/Hajimi0721owo/HachiMic/pull/4) 建议支持 Windows 10，分享 22H2 x64 上 CPU 0.6B 的实测结果。
 - [@vvv017](https://github.com/vvv017) · [#5](https://github.com/Hajimi0721owo/HachiMic/pull/5) 为 Windows 上的 Codex、Dot 和 Antigravity 提出自动朗读方案。
 
-如想补充署名或实测范围，欢迎自愿提交只改 README 的文档 PR。这里的致谢与 GitHub 自动生成的 Contributors 名单相互独立。
+想分享配音小技巧、补充实测结果或更正署名？提一个文档 PR 就好。
+
+如果已经写好了代码，欢迎按[双 PR 指南](CONTRIBUTING.md)分享。代码 PR 供我们参考，采纳后由我们独立实现和测试。另一份 PR 只写[贡献记录](CONTRIBUTORS.md)，我们核对后会合并，保留你的署名。
 
 ## 社区实践 · 在 Windows 上听任务结果
 
