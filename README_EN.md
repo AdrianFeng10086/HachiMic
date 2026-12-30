@@ -198,6 +198,16 @@ You are welcome to use Hajimi's voice in videos, podcasts, and other creative wo
 
 Only clone voices of yourself or speakers who have given explicit permission. Follow applicable AI-disclosure rules and never impersonate or mislead.
 
+## Star History
+
+<a href="https://www.star-history.com/#Hajimi0721owo/HachiMic&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=hajimi0721owo/hachimic&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=hajimi0721owo/hachimic&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=hajimi0721owo/hachimic&type=Date" />
+ </picture>
+</a>
+
 ---
 
 <p align="center">

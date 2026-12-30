@@ -193,6 +193,16 @@ Safari 会等整段合成后再播放。若浏览器拦截自动播放，点消�
 
 只使用本人或明确获准的录音，按适用规定标识 AI 合成内容，不冒充、不误导。
 
+## Star 趋势
+
+<a href="https://www.star-history.com/#Hajimi0721owo/HachiMic&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=hajimi0721owo/hachimic&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=hajimi0721owo/hachimic&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=hajimi0721owo/hachimic&type=Date" />
+ </picture>
+</a>
+
 ---
 
 <p align="center">
